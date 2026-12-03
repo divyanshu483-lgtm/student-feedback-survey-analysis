@@ -31,3 +31,8 @@ labelled charts and lists the top three improvement suggestions.
 - Lowest rated area: Pace of Teaching (3.13 / 5)
 - Top improvements asked by students: more practical sessions, slower
   teaching pace, better study material.
+
+## Project Report
+The complete project report (28 pages, in the university's sample format) is
+available on Google Drive:
+https://drive.google.com/file/d/1c48iN6cIPP1TWvAV_37s4T31ma5Zx54X/view?usp=sharing
