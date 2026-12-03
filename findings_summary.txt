@@ -1,0 +1,30 @@
+STUDENT FEEDBACK SURVEY ANALYSIS - FINDINGS SUMMARY
+====================================================
+Total valid responses analysed: 47
+
+Average rating per question (out of 5):
+  Teaching Quality: 3.89
+  Course Content Quality: 3.57
+  Pace of Teaching: 3.13
+  Doubt Clearing and Support: 3.55
+  Lab and Practical Sessions: 3.6
+  Overall Satisfaction: 3.47
+
+Average rating per course (out of 5):
+  Computer Fundamentals (CSE 103): 3.44
+  Digital Electronics: 3.68
+  Probability, Statistics & Linear Algebra: 3.36
+  Python Programming (CSE 101): 3.62
+
+Responses by improvement category:
+  More practical sessions: 12
+  Slower teaching pace: 11
+  Better study material: 8
+  Better lab infrastructure: 7
+  More doubt-clearing sessions: 6
+  Fairer assessment pattern: 3
+
+Top 3 improvement suggestions:
+  1. More practical sessions (12 students) - e.g. "More lab time per topic"
+  2. Slower teaching pace (11 students) - e.g. "Topics are covered too fast"
+  3. Better study material (8 students) - e.g. "Provide unit-wise notes and PDFs"
